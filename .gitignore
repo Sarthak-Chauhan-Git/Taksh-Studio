@@ -39,3 +39,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Local PDF outputs (keep the application template tracked)
+/tmp_generated_*.pdf
